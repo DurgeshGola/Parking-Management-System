@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--app-background, #F3F8F7);
+  color: var(--app-foreground, #18343B);
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+body[data-theme='dark'] {
+  --app-background: #0D171B;
+  --app-foreground: #E8F1EF;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--app-background, #F3F8F7);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #45B5A2;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #123B4A;
+}
+
+::selection {
+  background: rgba(21, 122, 112, 0.3);
+  color: var(--app-foreground, #123B4A);
+}
+
+body[data-theme='dark'] .MuiPaper-root,
+body[data-theme='dark'] .MuiAccordion-root,
+body[data-theme='dark'] .MuiDialog-paper,
+body[data-theme='dark'] .MuiMenu-paper {
+  background-color: #17262C !important;
+  color: #E8F1EF;
+}
+
+body[data-theme='dark'] .feature-card,
+body[data-theme='dark'] .testimonial-card {
+  background-image: none !important;
+}
+
+body[data-theme='dark'] .MuiPaper-root .MuiTypography-colorTextSecondary {
+  color: #AEC1C0;
+}
+
+body[data-theme='dark'] .MuiAccordionSummary-root,
+body[data-theme='dark'] .MuiAccordionDetails-root {
+  background-color: #17262C !important;
+}
+
+body[data-theme='dark'] .MuiOutlinedInput-notchedOutline {
+  border-color: #496168;
+}
+
+body[data-theme='dark'] .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #83DDCC;
+}
+
+body[data-theme='dark'] input::placeholder,
+body[data-theme='dark'] textarea::placeholder {
+  color: #AEC1C0;
+  opacity: 1;
+}
+
+:focus-visible {
+  outline: 3px solid #157A70;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+} 

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="640" viewBox="0 0 800 640" fill="none">
+  <defs>
+    <linearGradient id="garage" x1="290" y1="170" x2="568" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#D9F0EA"/>
+    </linearGradient>
+    <linearGradient id="side" x1="552" y1="220" x2="640" y2="460" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A9DCD1"/>
+      <stop offset="1" stop-color="#6CB9AD"/>
+    </linearGradient>
+    <linearGradient id="road" x1="350" y1="420" x2="715" y2="590" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#315D66"/>
+      <stop offset="1" stop-color="#183C48"/>
+    </linearGradient>
+    <linearGradient id="carTeal" x1="320" y1="400" x2="423" y2="475" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#57D0BA"/>
+      <stop offset="1" stop-color="#188A83"/>
+    </linearGradient>
+    <filter id="shadow" x="170" y="95" width="500" height="478" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+  </defs>
+
+  <circle cx="414" cy="320" r="248" fill="#BDEFE2" fill-opacity=".2"/>
+  <circle cx="414" cy="320" r="205" stroke="#D8FFF5" stroke-opacity=".22" stroke-width="2" stroke-dasharray="7 12"/>
+  <path d="M75 515c126-44 245-40 356-3 93 31 182 30 302-20v92H75v-69Z" fill="#D9F4EB" fill-opacity=".35"/>
+  <path d="M87 214h93v299H87z" fill="#D5ECE7" fill-opacity=".23"/>
+  <path d="M103 238h20v24h-20zm42 0h20v24h-20zm-42 47h20v24h-20zm42 0h20v24h-20zm-42 47h20v24h-20zm42 0h20v24h-20zm-42 47h20v24h-20zm42 0h20v24h-20z" fill="#E9FBF5" fill-opacity=".62"/>
+  <path d="M633 178h72v335h-72z" fill="#D5ECE7" fill-opacity=".2"/>
+  <path d="M649 202h16v26h-16zm34 0h16v26h-16zm-34 48h16v26h-16zm34 0h16v26h-16zm-34 48h16v26h-16zm34 0h16v26h-16zm-34 48h16v26h-16zm34 0h16v26h-16z" fill="#E9FBF5" fill-opacity=".56"/>
+
+  <path d="M228 492c128-77 263-83 465 10l-41 75H244l-16-85Z" fill="url(#road)"/>
+  <path d="M281 522c116-48 233-50 355 0" stroke="#E4F8F3" stroke-opacity=".78" stroke-width="5" stroke-linecap="round" stroke-dasharray="18 20"/>
+  <ellipse cx="432" cy="511" rx="211" ry="31" fill="#102F3A" fill-opacity=".28" filter="url(#shadow)"/>
+
+  <path d="m548 180 81 31v266l-81 24V180Z" fill="url(#side)"/>
+  <path d="M246 211c0-17 14-31 31-31h271v301H246V211Z" fill="url(#garage)"/>
+  <path d="M246 211c0-17 14-31 31-31h271v26H246v5Z" fill="#fff"/>
+  <path d="M246 281h304v15H246zm0 69h304v15H246zm0 69h304v15H246z" fill="#B5D9D1"/>
+  <path d="M267 230h63v44h-63zm83 0h63v44h-63zm83 0h96v44h-96zm-166 69h63v45h-63zm83 0h63v45h-63zm83 0h96v45h-96zm-166 69h63v45h-63zm83 0h63v45h-63zm83 0h96v45h-96zm-166 69h63v45h-63zm83 0h63v45h-63zm83 0h96v45h-96z" fill="#2C5962"/>
+  <path d="M267 230h63v44h-63zm83 0h63v44h-63zm83 0h96v44h-96zm-166 69h63v45h-63zm83 0h63v45h-63zm83 0h96v45h-96zm-166 69h63v45h-63zm83 0h63v45h-63zm83 0h96v45h-96z" fill="#153C48" fill-opacity=".82"/>
+  <path d="M267 420h63v45h-63zm83 0h63v45h-63zm83 0h96v45h-96z" fill="#153C48" fill-opacity=".82"/>
+  <path d="M575 246h40v17h-40zm0 70h40v17h-40zm0 70h40v17h-40z" fill="#DDF5EE" fill-opacity=".78"/>
+  <rect x="340" y="144" width="128" height="58" rx="16" fill="#123B4A"/>
+  <text x="404" y="186" fill="#fff" font-family="Arial,sans-serif" font-size="36" font-weight="700" text-anchor="middle">P</text>
+
+  <g transform="translate(294 441)">
+    <path d="m14 22 9-22h53l13 22 9 5v25H4V29l10-7Z" fill="url(#carTeal)"/>
+    <path d="m29 7-6 15h51L66 7H29Z" fill="#DFF8F2"/>
+    <path d="M14 25h68v6H14z" fill="#0F5559"/>
+    <circle cx="23" cy="51" r="9" fill="#123B4A"/><circle cx="75" cy="51" r="9" fill="#123B4A"/>
+    <circle cx="23" cy="51" r="4" fill="#D7ECE7"/><circle cx="75" cy="51" r="4" fill="#D7ECE7"/>
+  </g>
+  <g transform="translate(503 484) scale(.8)">
+    <path d="m14 22 9-22h53l13 22 9 5v25H4V29l10-7Z" fill="#F2B36E"/>
+    <path d="m29 7-6 15h51L66 7H29Z" fill="#FFF2DC"/>
+    <path d="M14 25h68v6H14z" fill="#AE7048"/>
+    <circle cx="23" cy="51" r="9" fill="#123B4A"/><circle cx="75" cy="51" r="9" fill="#123B4A"/>
+    <circle cx="23" cy="51" r="4" fill="#D7ECE7"/><circle cx="75" cy="51" r="4" fill="#D7ECE7"/>
+  </g>
+
+  <g transform="translate(585 86)">
+    <path d="M52 24c0 26-28 58-38 69C4 81-24 50-24 24a38 38 0 1 1 76 0Z" fill="#F5A86B"/>
+    <circle cx="14" cy="24" r="23" fill="#fff"/>
+    <path d="M7 39V9h14c9 0 14 5 14 13s-5 13-14 13h-5v4H7Zm9-12h5c4 0 6-1 6-5s-2-5-6-5h-5v10Z" fill="#123B4A"/>
+  </g>
+  <g transform="translate(77 395)">
+    <rect width="159" height="72" rx="18" fill="#fff"/>
+    <circle cx="31" cy="36" r="16" fill="#DDF5EE"/>
+    <path d="m23 36 6 6 11-13" stroke="#168A7F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="56" y="32" fill="#123B4A" font-family="Arial,sans-serif" font-size="13" font-weight="700">Parking nearby</text>
+    <text x="56" y="51" fill="#55747A" font-family="Arial,sans-serif" font-size="11">2 spots available</text>
+  </g>
+</svg>
