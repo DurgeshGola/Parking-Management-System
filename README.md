@@ -36,3 +36,9 @@ See [Park-Ease/README.md](Park-Ease/README.md) for setup details and API documen
 The project includes a Render Blueprint in `render.yaml` for the API and React frontend. During Render setup, enter your MongoDB Atlas connection string for `MONGODB_URI`; Render generates `JWT_SECRET`. Keep payment credentials unset to leave Razorpay checkout disabled.
 
 The frontend API URL is connected to the deployed API automatically. Make sure your Atlas network access rules allow connections from the API service. Render's free services may sleep when idle and take a short time to wake up.
+
+## Deploy the frontend on GitHub Pages
+
+The GitHub Actions workflow builds and deploys the React frontend to [GitHub Pages](https://durgeshgola.github.io/Parking-Management-System/). In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**. Each push to `main` deploys the frontend.
+
+GitHub Pages only hosts static files; it does not run the Express API or MongoDB. To enable app features that need the API, deploy the backend separately and set the repository Actions variable `REACT_APP_API_URL` to the backend's public URL under **Settings → Secrets and variables → Actions → Variables**.

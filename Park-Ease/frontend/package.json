@@ -2,6 +2,7 @@
   "name": "parking-management-frontend",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://durgeshgola.github.io/Parking-Management-System",
   "dependencies": {
     "@emotion/react": "^11.11.1",
     "@emotion/styled": "^11.11.0",
