@@ -56,11 +56,14 @@ const calculateDistanceKm = (originLat, originLng, destinationLat, destinationLn
 // Get user profile
 router.get('/profile', auth, async (req, res) => {
   try {
-    const user = await User.findById(req.user.id).select('-password');
+    const user = await User.findById(req.user.userId).select('-password');
+    if (!user) {
+      return res.status(404).json({ msg: 'User not found' });
+    }
     res.json(user);
   } catch (err) {
-    console.error(err.message);
-    res.status(500).send('Server Error');
+    console.error('Profile lookup failed:', err.message);
+    res.status(500).json({ msg: 'Server Error' });
   }
 });
 
@@ -461,7 +464,7 @@ router.patch('/bookings/:id/complete', auth, async (req, res) => {
     }
 
     // Check if user is authorized
-    if (booking.user.toString() !== req.user.id) {
+    if (booking.user.toString() !== req.user.userId) {
       return res.status(401).json({ msg: 'Not authorized' });
     }
 

@@ -24,14 +24,30 @@ app.get('/api/health', (req, res) => {
 });
 
 // Database connection
-mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/parking-management')
+const mongoUri = process.env.MONGODB_URI || 'mongodb://localhost:27017/parking-management';
+const isLocalMongoUri = /^mongodb(?:\+srv)?:\/\/(?:[^@/]+@)?(?:localhost|127\.0\.0\.1|\[::1\])(?=[:/]|$)/i.test(mongoUri);
+
+if (process.env.NODE_ENV === 'production' && isLocalMongoUri) {
+  console.error('MONGODB_URI must be set to a reachable MongoDB connection string in production.');
+  process.exit(1);
+}
+
+if (!process.env.JWT_SECRET) {
+  console.error('JWT_SECRET is required. Set it in the backend environment before starting the server.');
+  process.exit(1);
+}
+
+mongoose.connect(mongoUri)
 .then(() => {
   console.log('Connected to MongoDB');
-  // Start the booking completion scheduler
   startScheduler();
+  const PORT = process.env.PORT || 5000;
+  app.listen(PORT, () => {
+    console.log(`Server is running on port ${PORT}`);
+  });
 })
 .catch((err) => {
-  console.error('MongoDB connection error:', err);
+  console.error('MongoDB connection error:', err.message);
   process.exit(1);
 });
 
@@ -48,8 +64,3 @@ app.use((err, req, res, next) => {
     error: process.env.NODE_ENV === 'development' ? err.message : undefined
   });
 });
-
-const PORT = process.env.PORT || 5000;
-app.listen(PORT, () => {
-  console.log(`Server is running on port ${PORT}`);
-}); 

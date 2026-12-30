@@ -1,7 +1,7 @@
 const razorpayRequest = async (path, method, body) => {
   const { RAZORPAY_KEY_ID, RAZORPAY_KEY_SECRET } = process.env;
   if (!RAZORPAY_KEY_ID || !RAZORPAY_KEY_SECRET) {
-    const error = new Error('Prepaid checkout is disabled. Set RAZORPAY_KEY_ID and RAZORPAY_KEY_SECRET in Park-Ease/backend/.env using Razorpay test credentials, then restart the API.');
+    const error = new Error('Prepaid checkout is disabled. Configure RAZORPAY_KEY_ID and RAZORPAY_KEY_SECRET in the backend environment.');
     error.status = 503;
     throw error;
   }
